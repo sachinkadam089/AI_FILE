@@ -29,7 +29,7 @@ if hasattr(message, "reasoning_content") and message.reasoning_content:
     print("============ Models thinling content") 
     print(message.reasoning_content)
 
-    print("===============") 
+    print("===============")  
 print(response.choices[0].message.content)
 
 
